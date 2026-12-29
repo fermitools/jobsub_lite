@@ -471,7 +471,7 @@ def get_parser(
         " jobs in a DAG",
     )
     parser.add_argument(
-        "--gpu", metavar="NUMBER", help="request worker nodes have at least NUMBER cpus"
+        "--gpu", metavar="NUMBER", help="request worker nodes have at least NUMBER gpus"
     )
     parser.add_argument(
         "-L", "--log-file", "--log_file", help="Log file to hold log output from job."
